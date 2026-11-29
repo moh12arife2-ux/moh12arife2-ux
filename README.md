@@ -12,6 +12,17 @@
   <tbody>
     <tr>
   <td>
+    <tr>
+  <td>
+    <b>💇 Edarati – Salon SaaS</b>
+  </td>
+  <td colspan="4">
+    <img alt="Private Repository"
+      src="https://img.shields.io/badge/Repository-Private-343b41?style=flat-square"/>
+    <img alt="Production"
+      src="https://img.shields.io/badge/Status-Production-success?style=flat-square"/>
+  </td>
+</tr>
     <a href="https://github.com/moh12arife2-ux/DVLD">
       <b>🚗 DVLD Management System</b>
     </a>
