@@ -11,6 +11,25 @@
   </thead>
   <tbody>
     <tr>
+  <td>
+    <a href="https://github.com/moh12arife2-ux/DVLD">
+      <b>🚗 DVLD Management System</b>
+    </a>
+  </td>
+  <td>
+    <img alt="Stars" src="https://img.shields.io/github/stars/moh12arife2-ux/DVLD?style=flat-square&color=yellow"/>
+  </td>
+  <td>
+    <img alt="Forks" src="https://img.shields.io/github/forks/moh12arife2-ux/DVLD?style=flat-square&color=343b41"/>
+  </td>
+  <td>
+    <img alt="Issues" src="https://img.shields.io/github/issues/moh12arife2-ux/DVLD?style=flat-square&color=343b41"/>
+  </td>
+  <td>
+    <img alt="Pull Requests" src="https://img.shields.io/github/issues-pr/moh12arife2-ux/DVLD?style=flat-square&color=343b41"/>
+  </td>
+</tr>
+    <tr>
       <td><a href="https://github.com/moh12arife2-ux/Bank-System-CPP-OOP"><b>🏦 Bank System (OOP)</b></a></td>
       <td><img alt="Stars" src="https://img.shields.io/badge/stars-1-yellow?style=flat-square"/></td>
       <td><img alt="Forks" src="https://img.shields.io/badge/forks-0-343b41?style=flat-square"/></td>
